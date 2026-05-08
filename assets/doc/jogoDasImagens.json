@@ -1,0 +1,52 @@
+{
+  "fases": [
+    {
+      "numeroFase": 1,
+      "pontuacao": 0,
+      "imagens": [
+        {
+          "enunciado": ["assets/images/jogo_imagens/fase_1/enunciado_0.png"],
+          "opcoes": [
+            "assets/images/jogo_imagens/fase_1/opcao_0.png",
+            "assets/images/jogo_imagens/fase_1/opcao_1.png",
+            "assets/images/jogo_imagens/fase_1/opcao_2.png",
+            "assets/images/jogo_imagens/fase_1/opcao_3.png"
+          ],
+          "respostaCorreta": 2
+        }
+      ]
+    },
+    {
+      "numeroFase": 2,
+      "pontuacao": 0,
+      "imagens": [
+        {
+          "enunciado": ["assets/images/jogo_imagens/fase_2/enunciado_0.png"],
+          "opcoes": [
+            "assets/images/jogo_imagens/fase_2/opcao_0.png",
+            "assets/images/jogo_imagens/fase_2/opcao_1.png",
+            "assets/images/jogo_imagens/fase_2/opcao_2.png",
+            "assets/images/jogo_imagens/fase_2/opcao_3.png"
+          ],
+          "respostaCorreta": 0
+        }
+      ]
+    },
+    {
+      "numeroFase": 3,
+      "pontuacao": 0,
+      "imagens": [
+        {
+          "enunciado": ["assets/images/jogo_imagens/fase_3/enunciado_0.png", "assets/images/jogo_imagens/fase_3/enunciado_1.png"],
+          "opcoes": [
+            "assets/images/jogo_imagens/fase_3/opcao_0.png",
+            "assets/images/jogo_imagens/fase_3/opcao_1.png",
+            "assets/images/jogo_imagens/fase_3/opcao_2.png",
+            "assets/images/jogo_imagens/fase_3/opcao_3.png"
+          ],
+          "respostaCorreta": 1
+        }
+      ]
+    }
+  ]
+}

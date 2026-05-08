@@ -1,0 +1,352 @@
+{
+  "fases": [
+    {
+      "fase": 1,
+      "pontuacao": 0,
+      "questoes": [
+        {
+          "enunciado": "Quantas patas tem um cachorro?",
+          "opcoes": [
+            "2",
+            "3",
+            "4",
+            "5",
+            "6"
+          ],
+          "respostaCorreta": 2
+        },
+        {
+          "enunciado": "Qual é o som que o gato faz?",
+          "opcoes": [
+            "Au Au",
+            "Miau",
+            "Mu",
+            "Piu",
+            "Oink"
+          ],
+          "respostaCorreta": 1
+        },
+        {
+          "enunciado": "Quantos meses tem um ano?",
+          "opcoes": [
+            "10",
+            "11",
+            "12",
+            "13",
+            "14"
+          ],
+          "respostaCorreta": 2
+        },
+        {
+          "enunciado": "Quanto é 5 + 3?",
+          "opcoes": [
+            "6",
+            "7",
+            "8",
+            "9",
+            "10"
+          ],
+          "respostaCorreta": 2
+        },
+        {
+          "enunciado": "Qual o principal alimento dos ursos pandas?",
+          "opcoes": [
+            "Mel",
+            "Bambu",
+            "Peixe",
+            "Folhas",
+            "Frutas"
+          ],
+          "respostaCorreta": 1
+        },
+        {
+          "enunciado": "Qual é a cor da banana madura?",
+          "opcoes": [
+            "Verde",
+            "Amarela",
+            "Vermelha",
+            "Roxa",
+            "Branca"
+          ],
+          "respostaCorreta": 1
+        },
+        {
+          "enunciado": "Qual animal é conhecido por sua longa tromba?",
+          "opcoes": [
+            "Leão",
+            "Elefante",
+            "Girafa",
+            "Cavalo",
+            "Jacaré"
+          ],
+          "respostaCorreta": 1
+        },
+        {
+          "enunciado": "Qual fruta é conhecida por sua casca laranja?",
+          "opcoes": [
+            "Maçã",
+            "Banana",
+            "Laranja",
+            "Limão",
+            "Abacaxi"
+          ],
+          "respostaCorreta": 2
+        },
+        {
+          "enunciado": "Qual é a cor do céu em um dia claro?",
+          "opcoes": [
+            "Azul",
+            "Verde",
+            "Vermelho",
+            "Amarelo",
+            "Branco"
+          ],
+          "respostaCorreta": 0
+        },
+        {
+          "enunciado": "Quantos dias há em uma semana?",
+          "opcoes": [
+            "5",
+            "6",
+            "7",
+            "8",
+            "10"
+          ],
+          "respostaCorreta": 2
+        }
+      ]
+    },
+    {
+      "fase": 2,
+      "pontuacao": 0,
+      "questoes": [
+        {
+          "enunciado": "Quanto é 2 + 2?",
+          "opcoes": [
+            "3",
+            "4",
+            "5",
+            "6",
+            "7"
+          ],
+          "respostaCorreta": 1
+        },
+        {
+          "enunciado": "Qual animal é conhecido como o 'melhor amigo do homem'?",
+          "opcoes": [
+            "Gato",
+            "Cachorro",
+            "Pássaro",
+            "Peixe",
+            "Cavalo"
+          ],
+          "respostaCorreta": 1
+        },
+        {
+          "enunciado": "Qual destes é uma fruta?",
+          "opcoes": [
+            "Cenoura",
+            "Batata",
+            "Maçã",
+            "Cebola",
+            "Espinafre"
+          ],
+          "respostaCorreta": 2
+        },
+        {
+          "enunciado": "Qual destes é um estado brasileiro?",
+          "opcoes": [
+            "Buenos Aires",
+            "Lisboa",
+            "Bahia",
+            "Paris",
+            "Roma"
+          ],
+          "respostaCorreta": 2
+        },
+        {
+          "enunciado": "Quanto é 10 - 4?",
+          "opcoes": [
+            "5",
+            "6",
+            "7",
+            "4",
+            "3"
+          ],
+          "respostaCorreta": 1
+        },
+        {
+          "enunciado": "Qual é o maior órgão do corpo humano?",
+          "opcoes": [
+            "Coração",
+            "Pulmão",
+            "Fígado",
+            "Pele",
+            "Cérebro"
+          ],
+          "respostaCorreta": 3
+        },
+        {
+          "enunciado": "Quantos olhos tem uma aranha?",
+          "opcoes": [
+            "2",
+            "4",
+            "6",
+            "8",
+            "10"
+          ],
+          "respostaCorreta": 3
+        },
+        {
+          "enunciado": "Quantos segundos há em um minuto?",
+          "opcoes": [
+            "30",
+            "45",
+            "60",
+            "90",
+            "120"
+          ],
+          "respostaCorreta": 2
+        },
+        {
+          "enunciado": "Quantos minutos tem uma hora?",
+          "opcoes": [
+            "30",
+            "45",
+            "60",
+            "75",
+            "90"
+          ],
+          "respostaCorreta": 2
+        },
+        {
+          "enunciado": "Qual é o maior planeta do sistema solar?",
+          "opcoes": [
+            "Terra",
+            "Marte",
+            "Júpiter",
+            "Saturno",
+            "Netuno"
+          ],
+          "respostaCorreta": 2
+        }
+      ]
+    },
+    {
+      "fase": 3,
+      "pontuacao": 0,
+      "questoes": [
+        {
+          "enunciado": "O sol nasce em qual direção?",
+          "opcoes": [
+            "Norte",
+            "Sul",
+            "Leste",
+            "Oeste",
+            "Centro"
+          ],
+          "respostaCorreta": 2
+        },
+        {
+          "enunciado": "Quem pintou a Mona Lisa?",
+          "opcoes": [
+            "Van Gogh",
+            "Michelangelo",
+            "Leonardo da Vinci",
+            "Picasso",
+            "Monet"
+          ],
+          "respostaCorreta": 2
+        },
+        {
+          "enunciado": "Em que continente está localizado o Egito?",
+          "opcoes": [
+            "Ásia",
+            "África",
+            "Europa",
+            "América do Sul",
+            "Oceania"
+          ],
+          "respostaCorreta": 1
+        },
+        {
+          "enunciado": "Qual é o valor do número Pi até duas casas decimais?",
+          "opcoes": [
+            "3.12",
+            "3.14",
+            "3.15",
+            "3.16",
+            "3.18"
+          ],
+          "respostaCorreta": 1
+        },
+        {
+          "enunciado": "Qual é o principal componente do ar que respiramos?",
+          "opcoes": [
+            "Oxigênio",
+            "Nitrogênio",
+            "Carbono",
+            "Hidrogênio",
+            "Helio"
+          ],
+          "respostaCorreta": 1
+        },
+        {
+          "enunciado": "Qual é a capital do Canadá?",
+          "opcoes": [
+            "Toronto",
+            "Vancouver",
+            "Ottawa",
+            "Montreal",
+            "Calgary"
+          ],
+          "respostaCorreta": 2
+        },
+        {
+          "enunciado": "Quem escreveu 'Dom Quixote'?",
+          "opcoes": [
+            "Miguel de Cervantes",
+            "Gabriel García Márquez",
+            "William Shakespeare",
+            "Jorge Luis Borges",
+            "Machado de Assis"
+          ],
+          "respostaCorreta": 0
+        },
+        {
+          "enunciado": "Quantos ossos há no corpo humano adulto?",
+          "opcoes": [
+            "200",
+            "206",
+            "210",
+            "215",
+            "218"
+          ],
+          "respostaCorreta": 1
+        },
+        {
+          "enunciado": "Qual o significado da sigla 'ONU'?",
+          "opcoes": [
+            "Organização das Nações Unidas",
+            "Organização Não Unida",
+            "Organização Nativa Universal",
+            "Ordem Nacional Unificada",
+            "Ordem de Nações Unidas"
+          ],
+          "respostaCorreta": 0
+        },
+        {
+          "enunciado": "Em que ano aconteceu a independência do Brasil?",
+          "opcoes": [
+            "1808",
+            "1822",
+            "1889",
+            "1914",
+            "1930"
+          ],
+          "respostaCorreta": 1
+        }
+      ]
+    }
+  ]
+}

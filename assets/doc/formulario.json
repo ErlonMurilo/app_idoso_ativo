@@ -1,0 +1,74 @@
+{
+    "formulario": [
+      {
+        "id": 1,
+        "pergunta": "Você sentiu tristeza ou desânimo hoje?",
+        "opcoes": ["Sim", "Não"]
+      },
+      {
+        "id": 2,
+        "pergunta": "Hoje você se sentiu ansioso ou preocupado?",
+        "opcoes": ["Sim", "Não"]
+      },
+      {
+        "id": 3,
+        "pergunta": "Você teve dificuldade para se concentrar em tarefas simples?",
+        "opcoes": ["Sim", "Não"]
+      },
+      {
+        "id": 4,
+        "pergunta": "Você teve dificuldade para levantar da cama ou caminhar hoje?",
+        "opcoes": ["Sim", "Não"]
+      },
+      {
+        "id": 5,
+        "pergunta": "Você sentiu tontura ou desequilíbrio hoje?",
+        "opcoes": ["Sim", "Não"]
+      },
+      {
+        "id": 6,
+        "pergunta": "Como foi seu sono na última noite?",
+        "opcoes": ["Muito bom", "Bom", "Regular", "Ruim", "Muito ruim"]
+      },
+      {
+        "id": 7,
+        "pergunta": "Você sentiu muito sono ou cansaço excessivo durante o dia?",
+        "opcoes": ["Sim", "Não"]
+      },
+      {
+        "id": 8,
+        "pergunta": "Você conseguiu se alimentar bem hoje?",
+        "opcoes": ["Sim", "Não"]
+      },
+      {
+        "id": 9,
+        "pergunta": "Você tomou bastante água hoje?",
+        "opcoes": ["Sim", "Não"]
+      },
+      {
+        "id": 10,
+        "pergunta": "Você teve dificuldade para lembrar de coisas importantes hoje?",
+        "opcoes": ["Sim", "Não"]
+      },
+      {
+        "id": 11,
+        "pergunta": "Você se sentiu confuso ou teve dificuldade para entender algo que normalmente compreende bem?",
+        "opcoes": ["Sim", "Não"]
+      },
+      {
+        "id": 12,
+        "pergunta": "Você sentiu alguma dor hoje? Se sim, onde?",
+        "opcoes": ["Não senti dor", "Cabeça", "Costas", "Pernas", "Outra parte do corpo"]
+      },
+      {
+        "id": 13,
+        "pergunta": "Você teve falta de ar ou dificuldade para respirar?",
+        "opcoes": ["Sim", "Não"]
+      },
+      {
+        "id": 14,
+        "pergunta": "Você percebeu inchaço nas pernas ou nos pés?",
+        "opcoes": ["Sim", "Não"]
+      }
+    ]
+  }

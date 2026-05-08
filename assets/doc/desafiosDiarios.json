@@ -1,0 +1,60 @@
+{
+    "desafios_diarios": [
+        {
+            "id": 1,
+            "descricao": "Leia uma notícia."
+        },
+        {
+            "id": 2,
+            "descricao": "Busque uma notícia do seu interesse."
+        },
+        {
+            "id": 3,
+            "descricao": "Busque uma notícia da sua cidade."
+        },
+        {
+            "id": 4,
+            "descricao": "Jogue uma partida de caça-palavras no modo fácil."
+        },
+        {
+            "id": 5,
+            "descricao": "Jogue uma partida de caça-palavras no modo médio."
+        },
+        {
+            "id": 6,
+            "descricao": "Jogue uma partida de caça-palavras no modo difícil."
+        },
+        {
+            "id": 7,
+            "descricao": "Jogue uma partida do jogo da memória no modo fácil."
+        },
+        {
+            "id": 8,
+            "descricao": "Jogue uma partida do jogo da memória no modo médio."
+        },
+        {
+            "id": 9,
+            "descricao": "Jogue uma partida do jogo da memória no modo difícil."
+        },
+        {
+            "id": 10,
+            "descricao": "Jogue uma partida do jogo quiz"
+        },
+        {
+            "id": 11,
+            "descricao": "Jogue uma partida do jogo de relacionar imagens."
+        },
+        {
+            "id": 12,
+            "descricao": "Assista a um vídeo de exercício guiado."
+        },
+        {
+            "id": 13,
+            "descricao": "Responda como está se sentindo."
+        },
+        {
+            "id": 14,
+            "descricao": "Tome a medicação na hora certa."
+        }
+    ]
+}
